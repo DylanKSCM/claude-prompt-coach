@@ -57,7 +57,7 @@ Terms are introduced as your requests need them, not as a lecture.
 
 ## Results
 
-Used daily by a supply-chain director across operational agents (forecasting refreshes, vendor reconciliation, dashboards). In the first week the baseline review found the three gaps that caused most rework: vague bug reports (grounding), corrections after the fact instead of success criteria up front, and several tasks packed into one sentence (decomposition).
+Built and used by a supply-chain director. A baseline review of about 200 past prompts found three main gaps: vague bug reports (grounding), corrections after the fact instead of success criteria up front, and several tasks packed into one sentence (decomposition).
 
 ---
 
